@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Nómina</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Sistema de Nómina</h1>
+
+    <div class="formulario">
+        <select id="tipo">
+            <option value="asalariado">Asalariado</option>
+            <option value="horas">Por Horas</option>
+            <option value="comision">Por Comisión</option>
+            <option value="temporal">Temporal</option>
+        </select>
+
+        <input type="text" id="nombre" placeholder="Nombre">
+
+        <input type="number" id="salario" placeholder="Salario o Tarifa">
+
+        <input type="number" id="horas" placeholder="Horas trabajadas">
+
+        <input type="number" id="ventas" placeholder="Ventas">
+
+        <input type="number" id="años" placeholder="Años en la empresa">
+
+        <label>
+            <input type="checkbox" id="fondo"> Fondo de ahorro (solo horas)
+        </label>
+
+        <button onclick="calcular()">Calcular Salario</button>
+    </div>
+
+    <h2 id="resultado"></h2>
+
+    <script src="app.js"></script>
+</body>
+</html>
